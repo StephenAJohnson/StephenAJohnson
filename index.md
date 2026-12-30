@@ -1,6 +1,7 @@
-# Stephen A Johnson
-
-## Computer Science | Software Engineering | Cybersecurity
+---
+layout: default
+title: Stephen A. Johnson | Computer Science ePortfolio
+---
 
 Welcome to my professional ePortfolio.
 
@@ -11,15 +12,10 @@ and practical experience through selected projects.
 ## About Me
 
 I am a computer science student with a professional
-interest in software engineering, cybersecurity,
-risk management, and information security.
+interest in software engineering, data structures, and databases.
 
 My career objective is to develop secure, reliable,
 and efficient technology solutions.
-
-## Professional Self-Assessment
-
-[View My Professional Self-Assessment](assessment.md)
 
 ## Software Design and Engineering
 
@@ -33,24 +29,8 @@ and efficient technology solutions.
 
 [View Database Projects](databases.md)
 
-## Cybersecurity
-
-[View Cybersecurity Projects](cybersecurity.md)
-
-## Governance, Risk and Compliance
-
-[View GRC Projects](grc.md)
-
-## Code Review
-
-[Watch My Code Review](YOUR-VIDEO-LINK)
-
-## Resume
-
-[Download My Resume](resume.pdf)
-
 ## Contact
 
 - LinkedIn: [My LinkedIn] https://www.linkedin.com/in/stephen-a-johnson-217146192/
 - GitHub: [My GitHub] https://github.com/StephenAJohnson/StephenAJohnson/
-- Email: johnson.stephenlex@gmail.com
+- Email: stephen.johnson15@snhu.edu
