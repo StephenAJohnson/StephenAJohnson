@@ -1,6 +1,8 @@
-layout: page
+---
+layout: default
 title: Algorithms and data structure
 permalink: https:	/algorithms.html
+---
 
 # Algorithms and data structure
 
