@@ -23,7 +23,7 @@ and efficient technology solutions.
 
 ## Software Design and Engineering
 
-[View Software Engineering Projects](software.md)
+[Software Design and Engineering](software.html)
 
 ## Algorithms and Data Structures
 
