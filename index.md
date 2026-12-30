@@ -3,6 +3,8 @@ layout: default
 title: Stephen A. Johnson | Computer Science ePortfolio
 ---
 
+# Professional ePortfolio
+
 Welcome to my professional ePortfolio.
 
 This portfolio demonstrates my technical knowledge,
@@ -11,26 +13,31 @@ and practical experience through selected projects.
 
 ## About Me
 
-I am a computer science student with a professional
-interest in software engineering, data structures, and databases.
+I am a computer science student at Southern New Hampshire
+University with a professional interest in software
+engineering, algorithms, data structures, databases,
+and cybersecurity.
 
 My career objective is to develop secure, reliable,
 and efficient technology solutions.
 
-## Software Design and Engineering
+## Enhancement One
+### Software Design and Engineering
 
-[Software Design and Engineering](software.html)
+[View Software Design and Engineering Project](software.html)
 
-## Algorithms and Data Structures
+## Enhancement Two
+### Algorithms and Data Structures
 
-[View Algorithms Projects](algorithms.md)
+[View Algorithms and Data Structures Project](algorithms.html)
 
-## Databases
+## Enhancement Three
+### Databases
 
-[View Database Projects](databases.md)
+[View Database Project](databases.html)
 
 ## Contact
 
-- LinkedIn: [My LinkedIn] https://www.linkedin.com/in/stephen-a-johnson-217146192/
-- GitHub: [My GitHub] https://github.com/StephenAJohnson/StephenAJohnson/
-- Email: stephen.johnson15@snhu.edu
+- [LinkedIn](https://www.linkedin.com/in/stephen-a-johnson-217146192/)
+- [GitHub](https://github.com/StephenAJohnson)
+- [Email](stephen.johnson15@snhu.edu)
