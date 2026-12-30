@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Algorithms and data structure
-permalink: https:	/algorithms.html
+permalink: /algorithms.html
 ---
 
 # Algorithms and data structure
